@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#090d12">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>STREET CLASH 3D</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="game">
+    <div id="loading"><div class="loader-mark">SC<span>3D</span></div><div>LOADING THE BLOCK…</div><small>Preparing the arena</small></div>
+    <div id="hud" class="hidden">
+      <header class="topbar">
+        <div class="fighter player-info"><span class="tag">PLAYER 01</span><strong>ROOKIE</strong><div class="bar"><i id="player-health"></i></div><small>HP <b id="player-hp">100</b></small></div>
+        <div class="round-info"><b id="round-label">ROUND 01</b><strong id="timer">90</strong><small>STREET LEAGUE</small></div>
+        <div class="fighter enemy-info"><span class="tag">RIVAL</span><strong>THE ENFORCER</strong><div class="bar"><i id="enemy-health"></i></div><small>HP <b id="enemy-hp">100</b></small></div>
+      </header>
+      <div class="stamina-wrap"><span>STAMINA</span><div class="stamina"><i id="stamina-fill"></i></div></div>
+      <div id="message" class="message"></div>
+      <section class="controls">
+        <div class="move-zone"><div id="joystick"><div id="stick"></div></div><span class="control-hint">MOVE</span></div>
+        <div class="action-zone">
+          <button class="action block" data-action="block">BLOCK</button>
+          <button class="action punch" data-action="punch">PUNCH</button>
+          <button class="action kick" data-action="kick">KICK</button>
+          <button class="action special" data-action="special">SPECIAL</button>
+        </div>
+      </section>
+      <div id="result" class="result hidden">
+        <div class="result-card"><span class="result-kicker">STREET CLASH 3D</span><h1 id="result-title">KNOCKOUT</h1><p id="result-copy">The block remembers.</p><button id="restart">FIGHT AGAIN</button></div>
+      </div>
+      <div class="brand">STREET <b>CLASH</b> <span>3D</span></div>
+    </div>
+    <div id="error" class="error hidden">3D engine could not load. Check your internet connection and reload.</div>
+  </main>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
